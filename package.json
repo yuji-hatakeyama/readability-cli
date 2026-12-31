@@ -1,8 +1,18 @@
 {
+  "scripts": {
+    "format": "prettier --write src",
+    "format:check": "prettier --check src"
+  },
+  "prettier": {
+    "singleQuote": true
+  },
   "dependencies": {
     "@mozilla/readability": "^0.6.0",
     "command-line-args": "^6.0.1",
     "command-line-usage": "^7.0.3",
     "jsdom": "^31.3.0"
+  },
+  "devDependencies": {
+    "prettier": "3.10.3"
   }
 }
